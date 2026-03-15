@@ -1,0 +1,28 @@
+# Datendateien (zu groß / sensibel)
+*.csv
+*.geojson
+*.xlsx
+*.xls
+*.shp
+*.dbf
+*.shx
+*.prj
+*.cpg
+
+# Log-Dateien
+*.log.txt
+*.log
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
